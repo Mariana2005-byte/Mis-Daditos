@@ -1,0 +1,16 @@
+{
+  "name": "Dados Estilo Ruleta ASMR",
+  "short_name": "Daditos ASMR",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ff007f",
+  "theme_color": "#7f00ff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5726/5726662.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

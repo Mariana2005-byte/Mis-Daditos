@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dados Estilo Ruleta ASMR</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Conexión para el modo Aplicación / Sin Internet -->
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1 class="title">🎲 ¡Daditos! 🎲</h1>
+        
+        <div class="dice-wrapper" id="dice-wrapper">
+            <!-- Contenedor para las chispas de luz -->
+            <div class="particles-container" id="particles-container"></div>
+            
+            <div class="dice" id="dice">
+                <span class="default-text">?</span>
+            </div>
+        </div>
+
+        <div class="message-box">
+            <p id="lucky-message">¡Toca la pantalla para girar el dado!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
